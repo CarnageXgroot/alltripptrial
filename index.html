@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alltripp Travel Agency - Elevate Your Travel Journey</title>
+  <meta name="description"
+    content="Discover paradise, find your next adventure, and book flights easily with Alltripp Travel Agency. Real reviews, bento layouts, destinations.">
+
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=Sora:wght@100..800&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <nav class="nav-container">
+      <div class="nav-logo">
+        <a href="#" id="home-link-logo">
+          <img src="assets/logo.svg" alt="Alltripp Logo" id="logo-img">
+        </a>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#" class="nav-item active" id="nav-home">Home</a></li>
+        <li><a href="#" class="nav-item" id="nav-about">About</a></li>
+        <li><a href="#" class="nav-item" id="nav-tour">Tour</a></li>
+        <li><a href="#" class="nav-item" id="nav-package">Package</a></li>
+        <li><a href="#" class="nav-item" id="nav-contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn btn-primary" id="btn-book-trip-nav">Book Trip</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content Area -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-background-wrapper">
+        <div class="hero-gradient-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <span class="hero-subtitle">Elevate your travel journey</span>
+        <h1 class="hero-title">Experience<br>The Magic<br>Of Flight!</h1>
+        <button class="btn btn-hero" id="btn-book-now-hero">
+          Book A Trip Now
+          <span class="btn-icon"><img src="assets/hero-arrow.svg" alt="Arrow icon"></span>
+        </button>
+      </div>
+
+      <!-- Hero Cutout and Know More Card -->
+      <div class="hero-cutout">
+        <div class="know-more-card">
+          <div class="card-header">
+            <a href="#" class="know-more-link" id="link-know-more">
+              <span>Know More</span>
+              <img src="assets/know-more-arrow.svg" alt="Arrow" class="know-more-arrow">
+            </a>
+          </div>
+          <div class="card-body">
+            <div class="avatar-group">
+              <img src="assets/avatar-1.png" alt="Traveler 1" class="avatar-img">
+              <img src="assets/avatar-2.png" alt="Traveler 2" class="avatar-img">
+              <img src="assets/avatar-3.png" alt="Traveler 3" class="avatar-img">
+            </div>
+            <div class="card-text-container">
+              <h4 class="card-headline">Awesome Places</h4>
+              <p class="card-subtext">Discover the world one adventure at a time</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations-section">
+      <div class="section-header">
+        <div class="header-text">
+          <span class="section-subtitle">Most loved destinations</span>
+          <h2 class="section-title">Discover the world's favorite spots for your next journey.</h2>
+        </div>
+        <div class="carousel-controls">
+          <button class="btn-circle btn-prev" aria-label="Previous slide" id="btn-carousel-prev">
+            <img src="assets/carousel-prev.svg" alt="Previous">
+          </button>
+          <button class="btn-circle btn-next" aria-label="Next slide" id="btn-carousel-next">
+            <img src="assets/carousel-next.svg" alt="Next">
+          </button>
+        </div>
+      </div>
+
+      <div class="destinations-grid">
+
+        <!-- Bali Card -->
+        <div class="destination-card">
+          <div class="card-img-wrapper" style="background-image: url('assets/bali.png');">
+            <button class="card-action-btn" aria-label="More about Bali" id="btn-bali-more">
+              <img src="assets/card-arrow-top-right.svg" alt="Arrow icon">
+            </button>
+          </div>
+          <div class="destination-card-content">
+            <div class="destination-info">
+              <h3 class="destination-name">Paradise Found in Bali</h3>
+              <div class="destination-meta-row">
+                <span class="meta-item">
+                  <img src="assets/icon-calendar.svg" alt="Calendar icon" class="meta-icon">
+                  Apr 19–22, 2025
+                </span>
+                <span class="meta-item">
+                  <img src="assets/icon-location.svg" alt="Location icon" class="meta-icon">
+                  Bali
+                </span>
+              </div>
+            </div>
+            <div class="destination-booking">
+              <span class="price-tag">3,200$</span>
+              <button class="btn btn-book-now" id="btn-bali-book">
+                Book now
+                <img src="assets/icon-book-arrow.svg" alt="Arrow icon">
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Santorini Card -->
+        <div class="destination-card">
+          <div class="card-img-wrapper" style="background-image: url('assets/santorini.png');">
+            <button class="card-action-btn" aria-label="More about Santorini" id="btn-santorini-more">
+              <img src="assets/card-arrow-top-right.svg" alt="Arrow icon">
+            </button>
+          </div>
+          <div class="destination-card-content">
+            <div class="destination-info">
+              <h3 class="destination-name">Romance in the Aegean</h3>
+              <div class="destination-meta-row">
+                <span class="meta-item">
+                  <img src="assets/icon-calendar.svg" alt="Calendar icon" class="meta-icon">
+                  Jun 04–05, 2025
+                </span>
+                <span class="meta-item">
+                  <img src="assets/icon-location.svg" alt="Location icon" class="meta-icon">
+                  Santorini
+                </span>
+              </div>
+            </div>
+            <div class="destination-booking">
+              <span class="price-tag">4,500$</span>
+              <button class="btn btn-book-now" id="btn-santorini-book">
+                Book now
+                <img src="assets/icon-book-arrow.svg" alt="Arrow icon">
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kyoto Card -->
+        <div class="destination-card">
+          <div class="card-img-wrapper" style="background-image: url('assets/kyoto.png');">
+            <button class="card-action-btn" aria-label="More about Kyoto" id="btn-kyoto-more">
+              <img src="assets/card-arrow-top-right.svg" alt="Arrow icon">
+            </button>
+          </div>
+          <div class="destination-card-content">
+            <div class="destination-info">
+              <h3 class="destination-name">Timeless Beauty in Kyoto</h3>
+              <div class="destination-meta-row">
+                <span class="meta-item">
+                  <img src="assets/icon-calendar.svg" alt="Calendar icon" class="meta-icon">
+                  Mar 03–07, 2025
+                </span>
+                <span class="meta-item">
+                  <img src="assets/icon-location.svg" alt="Location icon" class="meta-icon">
+                  Kyoto
+                </span>
+              </div>
+            </div>
+            <div class="destination-booking">
+              <span class="price-tag">6,100$</span>
+              <button class="btn btn-book-now" id="btn-kyoto-book">
+                Book now
+                <img src="assets/icon-book-arrow.svg" alt="Arrow icon">
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works-section">
+      <div class="section-center-header">
+        <h2 class="section-center-title">How It Works</h2>
+        <p class="section-center-subtitle">Experience the easiest way to book your next adventure in 3 simple steps.</p>
+      </div>
+
+      <div class="steps-grid">
+        <!-- Step 1 -->
+        <div class="step-card">
+          <div class="step-icon-wrapper">
+            <img src="assets/how-it-works-1.svg" alt="Browse destinations icon">
+          </div>
+          <h3 class="step-title">Choose Destination</h3>
+          <p class="step-desc">Browse our curated list of world-class destinations and find your perfect getaway.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card">
+          <div class="step-icon-wrapper">
+            <img src="assets/how-it-works-2.svg" alt="Customize trip icon">
+          </div>
+          <h3 class="step-title">Book Your Trip</h3>
+          <p class="step-desc">Select your dates, customize your package, and secure your booking with our easy payment
+            system.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card">
+          <div class="step-icon-wrapper">
+            <img src="assets/how-it-works-3.svg" alt="Pack bags icon">
+          </div>
+          <h3 class="step-title">Start Your Journey</h3>
+          <p class="step-desc">Pack your bags and get ready for an unforgettable experience with Alltripp.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Bento Section -->
+    <section id="explore" class="explore-section">
+      <div class="filter-tabs-wrapper">
+        <div class="filter-tabs">
+          <button class="filter-tab active" id="tab-all">All</button>
+          <button class="filter-tab" id="tab-mountain">Mountain</button>
+          <button class="filter-tab" id="tab-beach">Beach</button>
+          <button class="filter-tab" id="tab-lake">Lake</button>
+        </div>
+      </div>
+
+      <!-- Bento Grid -->
+      <div class="bento-grid">
+
+        <!-- Thailand - Small square -->
+        <div class="bento-card bento-thailand" style="background-image: url('assets/thailand.png');">
+          <div class="bento-overlay-tag">
+            <img src="assets/pin-icon.svg" alt="Pin icon">
+            <span>Thailand</span>
+          </div>
+        </div>
+
+        <!-- Europe Tour - Wide rectangle -->
+        <div class="bento-card bento-europe" style="background-image: url('assets/europe.png');">
+          <div class="bento-overlay-tag">
+            <img src="assets/pin-icon.svg" alt="Pin icon">
+            <span>Europe Tour</span>
+          </div>
+        </div>
+
+        <!-- Sri Lanka - Vertical -->
+        <div class="bento-card bento-srilanka" style="background-image: url('assets/sri-lanka.png');">
+          <div class="bento-overlay-tag">
+            <img src="assets/pin-icon.svg" alt="Pin icon">
+            <span>Sri Lanka</span>
+          </div>
+        </div>
+
+        <!-- Wide Paris / Skyline -->
+        <div class="bento-card bento-paris-skyline" style="background-image: url('assets/paris-skyline.png');">
+          <div class="bento-overlay-tag">
+            <img src="assets/pin-icon.svg" alt="Pin icon">
+            <span>Europe Tour</span>
+          </div>
+        </div>
+
+        <!-- Vertical pool / Paris -->
+        <div class="bento-card bento-paris-pool" style="background-image: url('assets/paris-pool.png');">
+          <div class="bento-overlay-tag">
+            <img src="assets/pin-icon.svg" alt="Pin icon">
+            <span>Paris, France</span>
+          </div>
+        </div>
+
+        <!-- Singapore - bottom square -->
+        <div class="bento-card bento-singapore" style="background-image: url('assets/singapore.png');">
+          <div class="bento-overlay-tag">
+            <img src="assets/pin-icon.svg" alt="Pin icon">
+            <span>Singapore</span>
+          </div>
+        </div>
+        <div class="bento-card bento-singapore" style="background-image: url('assets/singapore.png');">
+          <div class="bento-overlay-tag">
+            <img src="assets/pin-icon.svg" alt="Pin icon">
+            <span>Singapore</span>
+          </div>
+        </div>
+        <div class="bento-card bento-singapore" style="background-image: url('assets/singapore.png');">
+          <div class="bento-overlay-tag">
+            <img src="assets/pin-icon.svg" alt="Pin icon">
+            <span>Singapore</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="section-center-header">
+        <h2 class="section-center-title">What Our Travelers Say</h2>
+        <p class="section-center-subtitle">Real stories from people who explored the world with Alltripp.</p>
+      </div>
+
+      <div class="testimonials-slider">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div class="card-inner">
+            <div class="stars-row">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+            </div>
+            <blockquote class="testimonial-quote">
+              "The trip to Bali was absolutely life-changing. Every detail was handled perfectly, from the luxury villas
+              to the local tours."
+            </blockquote>
+          </div>
+          <div class="testimonial-user">
+            <div class="user-avatar">
+              <img src="assets/avatar-1.png" alt="Sarah J.">
+            </div>
+            <div class="user-info">
+              <cite class="user-name">Sarah J.</cite>
+              <span class="user-location">New York, USA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div class="card-inner">
+            <div class="stars-row">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+            </div>
+            <blockquote class="testimonial-quote">
+              "Santorini was a dream come true. Alltripp's recommendations for sunset spots were spot on. Highly
+              recommend!"
+            </blockquote>
+          </div>
+          <div class="testimonial-user">
+            <div class="user-avatar">
+              <img src="assets/avatar-2.png" alt="Michael R.">
+            </div>
+            <div class="user-info">
+              <cite class="user-name">Michael R.</cite>
+              <span class="user-location">London, UK</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div class="card-inner">
+            <div class="stars-row">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+              <img src="assets/star.svg" alt="Star" class="star-icon">
+            </div>
+            <blockquote class="testimonial-quote">
+              "The attention to detail and customer service is unmatched. I've booked three trips now and each one was
+              flawless."
+            </blockquote>
+          </div>
+          <div class="testimonial-user">
+            <div class="user-avatar">
+              <img src="assets/avatar-3.png" alt="Elena K.">
+            </div>
+            <div class="user-info">
+              <cite class="user-name">Elena K.</cite>
+              <span class="user-location">Berlin, Germany</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonials-controls">
+        <button class="btn-circle btn-prev" aria-label="Previous testimonial" id="btn-testimonial-prev">
+          <img src="assets/carousel-prev.svg" alt="Previous">
+        </button>
+        <button class="btn-circle btn-next" aria-label="Next testimonial" id="btn-testimonial-next">
+          <img src="assets/carousel-next.svg" alt="Next">
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">
+        <a href="#" id="footer-logo-link">
+          <img src="assets/logo-white.svg" alt="Alltripp Logo White">
+        </a>
+      </div>
+      <nav class="footer-nav">
+        <a href="#" class="footer-link" id="link-privacy">Privacy Policy</a>
+        <a href="#" class="footer-link" id="link-terms">Terms of Service</a>
+        <a href="#" class="footer-link" id="link-faq">FAQ</a>
+        <a href="#" class="footer-link" id="link-support">Support</a>
+      </nav>
+      <div class="footer-copy">
+        <span>&copy; 2024 Alltripp Travel Agency. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
